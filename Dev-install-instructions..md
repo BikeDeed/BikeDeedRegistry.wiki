@@ -11,6 +11,6 @@
 * echo eatshit > log/development.log
 * bundle exec foreman start -f Procfile_development
 * rake db:setup
-* rake seed_test_users_and_bikes`
+* rake seed_test_users_and_bikes
 * in browser go to localhost:3001
 * log in as user@example.com/please12
