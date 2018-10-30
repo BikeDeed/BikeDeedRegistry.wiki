@@ -1,5 +1,5 @@
-* install virtualbox
-* install vagrant
+* install virtualbox on your Mac
+* install vagrant on your Mac
 * cd ~
 * git clone https://github.com/BikeDeed/BikeDeedRegistry.git
 * cd BikeDeedRegistry
