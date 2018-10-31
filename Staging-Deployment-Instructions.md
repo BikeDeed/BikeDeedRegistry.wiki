@@ -1,6 +1,7 @@
 * cd ~
 * git clone https://github.com/BikeDeed/BikeDeedRegistry.git
 * cd BikeDeedRegistry
+* vi ./app/controllers/application_controller.rb and change protocol from http to https
 * sudo su
 * export NODE_ENV=development
 * export RAILS_ENV=development
