@@ -1,15 +1,10 @@
-* install virtualbox on your Mac
-* install vagrant on your Mac
+* install Docker on your Mac
 * cd ~
 * git clone https://github.com/BikeDeed/BikeDeedRegistry.git
 * cd BikeDeedRegistry
-* vagrant up
-* vagrant ssh
-* cd /vagrant
-* rvm install "ruby-2.5.1"
-* bundle install
-* echo eatshit > log/development.log
-* bundle exec foreman start -f Procfile_development
+* docker-compose build
+* docker-compose up -d
+* docker exec -it bikedeedregistry_app_1 /bin/bash
 * rake db:setup
 * rake seed_test_users_and_bikes
 * in browser go to localhost:3001
