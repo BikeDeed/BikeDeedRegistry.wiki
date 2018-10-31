@@ -9,5 +9,5 @@
 * docker exec -it bikedeedregistry_app_1 /bin/bash
 * rake db:setup
 * rake seed_test_users_and_bikes
-* in browser go to localhost:3001
+* in browser go to https://staging.bikedeed.io
 * log in as user@example.com/please12
