@@ -1,4 +1,6 @@
 * install Docker on your Mac
+* export NODE_ENV=development
+* export RAILS_ENV=development
 * cd ~
 * git clone https://github.com/BikeDeed/BikeDeedRegistry.git
 * cd BikeDeedRegistry
