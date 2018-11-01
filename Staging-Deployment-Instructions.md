@@ -3,8 +3,8 @@
 * cd BikeDeedRegistry
 * vi ./app/controllers/application_controller.rb and change protocol from http to https
 * sudo su
-* export NODE_ENV=development
-* export RAILS_ENV=development
+* export NODE_ENV=staging
+* export RAILS_ENV=staging
 * docker-compose build
 * docker-compose up -d
 * docker exec -it bikedeedregistry_app_1 /bin/bash
