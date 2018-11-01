@@ -4,8 +4,8 @@
 * cd ~
 * git clone https://github.com/BikeDeed/BikeDeedRegistry.git
 * cd BikeDeedRegistry
-* docker-compose build
-* docker-compose up -d
+* docker-compose -f docker-compose-development.yml build
+* docker-compose -f docker-compose-development.yml up -d
 * docker exec -it bikedeedregistry_app_1 /bin/bash
 * rake db:setup
 * rake seed_test_users_and_bikes
