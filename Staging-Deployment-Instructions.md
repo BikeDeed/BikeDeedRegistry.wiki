@@ -1,9 +1,8 @@
+* ssh staging.bikedeed.io 
 * cd ~
 * git clone https://github.com/BikeDeed/BikeDeedRegistry.git
 * cd BikeDeedRegistry
 * sudo su
-* export NODE_ENV=staging
-* export RAILS_ENV=staging
 * docker-compose -f docker-compose-staging.yml build
 * docker-compose -f docker-compose-staging.yml up -d
 * docker exec -it bikedeedregistry_app_1 /bin/bash
