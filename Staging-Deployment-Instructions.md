@@ -2,9 +2,10 @@
 * cd ~
 * git clone https://github.com/BikeDeed/BikeDeedRegistry.git
 * cd BikeDeedRegistry
+* change "staging:" to "development" in config/database.yml and comment out "development:" lines.
 * sudo su
-* export RAILS_ENV=staging
-* export NODE_ENV=staging
+* export RAILS_ENV=development
+* export NODE_ENV=development
 * docker-compose -f docker-compose-staging.yml build
 * docker-compose -f docker-compose-staging.yml up -d
 * docker exec -it bikedeedregistry_app_1 /bin/bash
