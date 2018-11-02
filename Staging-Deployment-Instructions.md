@@ -3,6 +3,7 @@
 * git clone https://github.com/BikeDeed/BikeDeedRegistry.git
 * cd BikeDeedRegistry
 * change "staging:" to "development" in config/database.yml and comment out "development:" lines.
+* in app/controllers/application_controller.rb change line under "elsif Rails.env.development?" from "{ :protocol => "http" }" to "{ :protocol => "https" }"
 * sudo su
 * export RAILS_ENV=development
 * export NODE_ENV=development
